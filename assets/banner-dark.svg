@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 278" width="920" height="278" role="img" aria-label="Alireza Hosseini — Applied AI Engineer">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="918" height="276" rx="14"/>
+    </clipPath>
+    <radialGradient id="amber-glow" cx="84%" cy="22%" r="44%">
+      <stop offset="0%" stop-color="#e59a24" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#e59a24" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#0c0c0a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e59a24"/>
+      <stop offset="65%" stop-color="#f5b84c"/>
+      <stop offset="100%" stop-color="#e59a24" stop-opacity="0.25"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="1" y="1" width="918" height="276" fill="#0c0c0a"/>
+    <rect x="1" y="1" width="918" height="276" fill="url(#amber-glow)"/>
+    <rect x="1" y="1" width="918" height="3" fill="url(#accent-bar)"/>
+
+    <!-- Subtle graph / retrieval motif -->
+    <g stroke="#e59a24" stroke-opacity="0.18" stroke-width="1.2" fill="none">
+      <line x1="684" y1="54" x2="742" y2="38"/>
+      <line x1="742" y1="38" x2="812" y2="62"/>
+      <line x1="812" y1="62" x2="866" y2="44"/>
+      <line x1="684" y1="54" x2="724" y2="106"/>
+      <line x1="742" y1="38" x2="724" y2="106"/>
+      <line x1="742" y1="38" x2="788" y2="112"/>
+      <line x1="812" y1="62" x2="788" y2="112"/>
+      <line x1="812" y1="62" x2="858" y2="114"/>
+      <line x1="724" y1="106" x2="788" y2="112"/>
+      <line x1="788" y1="112" x2="858" y2="114"/>
+    </g>
+    <g>
+      <circle cx="684" cy="54" r="3.2" fill="#e59a24" fill-opacity="0.45"/>
+      <circle cx="742" cy="38" r="4.5" fill="#e59a24" fill-opacity="0.72"/>
+      <circle cx="812" cy="62" r="5" fill="#e59a24" fill-opacity="0.88"/>
+      <circle cx="812" cy="62" r="10" fill="none" stroke="#e59a24" stroke-opacity="0.28" stroke-width="1"/>
+      <circle cx="866" cy="44" r="3" fill="#f5f2eb" fill-opacity="0.35"/>
+      <circle cx="724" cy="106" r="3.2" fill="#f5f2eb" fill-opacity="0.32"/>
+      <circle cx="788" cy="112" r="3.8" fill="#e59a24" fill-opacity="0.52"/>
+      <circle cx="858" cy="114" r="3" fill="#f5f2eb" fill-opacity="0.28"/>
+    </g>
+
+    <!-- Header typography -->
+    <text x="44" y="68" class="sans" font-size="40" fill="#f5f2eb" letter-spacing="-0.8">
+      <tspan font-weight="300">Alireza </tspan><tspan font-weight="700">Hosseini</tspan>
+    </text>
+    <text x="44" y="101" class="sans" font-size="16.5">
+      <tspan fill="#e59a24" font-weight="600">Applied AI Engineer</tspan><tspan fill="#8a847a" font-weight="400">  ·  Ceres</tspan>
+    </text>
+    <text x="44" y="130" class="sans" font-size="14.5" fill="#a8a298" font-weight="400">
+      Production AI systems, retrieval engines, and ML platforms built to scale.
+    </text>
+
+    <!-- KPI strip -->
+    <rect x="44" y="164" width="832" height="80" rx="10" fill="#13120f" stroke="#262420" stroke-width="1"/>
+    <line x1="252" y1="180" x2="252" y2="228" stroke="#262420" stroke-width="1"/>
+    <line x1="460" y1="180" x2="460" y2="228" stroke="#262420" stroke-width="1"/>
+    <line x1="668" y1="180" x2="668" y2="228" stroke="#262420" stroke-width="1"/>
+
+    <text x="68" y="201" class="sans" font-size="25" font-weight="700" fill="#f5f2eb" letter-spacing="-0.5">8<tspan fill="#e59a24">+</tspan></text>
+    <text x="68" y="223" class="sans" font-size="12.5" fill="#9a948a">years in ML &amp; backend</text>
+
+    <text x="276" y="201" class="sans" font-size="25" font-weight="700" fill="#f5f2eb" letter-spacing="-0.5">10.6<tspan fill="#e59a24">%</tspan></text>
+    <text x="276" y="223" class="sans" font-size="12.5" fill="#9a948a">forecast error cut</text>
+
+    <text x="484" y="201" class="sans" font-size="25" font-weight="700" fill="#f5f2eb" letter-spacing="-0.5"><tspan fill="#e59a24">~</tspan>98<tspan fill="#e59a24">%</tspan></text>
+    <text x="484" y="223" class="sans" font-size="12.5" fill="#9a948a">GPU compute spend cut</text>
+
+    <text x="692" y="201" class="sans" font-size="25" font-weight="700" fill="#f5f2eb" letter-spacing="-0.5">400<tspan fill="#e59a24">K</tspan></text>
+    <text x="692" y="223" class="sans" font-size="12.5" fill="#9a948a">consumer users scaled</text>
+  </g>
+
+  <rect x="1" y="1" width="918" height="276" rx="14" fill="none" stroke="#262420" stroke-width="1"/>
+</svg>
