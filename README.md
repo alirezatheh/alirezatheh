@@ -28,7 +28,7 @@
 
 | Project | Role | Overview |
 |---|---|---|
-| **[perke](https://github.com/alirezatheh/perke)** | Author · PyPI | Unsupervised graph-based Persian keyphrase extraction & native RTL visualizations (`★74`, 100% coverage) |
+| **[perke](https://github.com/alirezatheh/perke)** | Author · PyPI | Unsupervised graph-based Persian keyphrase extraction & native RTL visualizations (`★74`, 100% coverage · [Live Demo](https://perke-demo.streamlit.app) · [HF Space](https://huggingface.co/spaces/alirezatheh/perke)) |
 | **[medicure](https://github.com/alirezatheh/medicure)** | Author | Media and subtitle organizer CLI for movies and TV shows |
 | **[auto-bump-versions](https://github.com/alirezatheh/auto-bump-versions)** · **[github-auto-publish](https://github.com/alirezatheh/github-auto-publish)** · **[pypi-auto-publish](https://github.com/alirezatheh/pypi-auto-publish)** | Author | GitHub Actions suite for automated changelog bumping, GitHub Releases, and PEP 518 PyPI publishing |
 | **[embeddings-benchmark/mteb](https://github.com/embeddings-benchmark/mteb/pulls?q=is%3Apr+author%3Aalirezatheh+is%3Amerged)** | Contributor | Merged deduplicated `SadeemQuestionRetrieval.v2` retrieval benchmark |
